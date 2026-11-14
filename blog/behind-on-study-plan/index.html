@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Analytics (GTM + Meta Pixel) — loaded on the visitor's first scroll/tap/key/mouse move, or 10s
+       after page load, so they never slow down the first paint. Events fired before that are queued. -->
+  <script>
+  (function (w, d) {
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var n = w.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!w._fbq) w._fbq = n; n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    fbq('init', '1051868494559436');
+    fbq('track', 'PageView');
+    var done = false, evs = ['pointerdown', 'keydown', 'scroll', 'touchstart', 'mousemove'];
+    function add(src, attrs) {
+      var s = d.createElement('script'); s.async = true; s.src = src;
+      for (var k in attrs || {}) s.setAttribute(k, attrs[k]);
+      d.head.appendChild(s);
+    }
+    function go() {
+      if (done) return; done = true;
+      evs.forEach(function (e) { w.removeEventListener(e, go); });
+      add('https://www.googletagmanager.com/gtm.js?id=GTM-PCJFGFXG');
+      add('https://connect.facebook.net/en_US/fbevents.js');
+    }
+    evs.forEach(function (e) { w.addEventListener(e, go, { passive: true }); });
+    w.addEventListener('load', function () { setTimeout(go, 10000); });
+  })(window, document);
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1051868494559436&ev=PageView&noscript=1"/></noscript>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Behind on Your Study Plan? How to Catch Up Without Starting Over (+ Catch-Up Calculator)</title>
+  <meta name="description" content="Fell behind on your study plan? Don't restart and don't cram. Count what's left, pick one or two of five fixes and rebuild only the remaining days. Free catch-up calculator, a worked example and how to re-plan in ClassTrack on your phone or the web." />
+  <meta name="theme-color" content="#6C5CE7" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Prince Kumar" />
+  <meta name="keywords" content="behind on study plan, how to catch up on studying, fell behind on studies, study plan catch up, how to catch up on revision, missed study days, how to reschedule a study plan, catch up calculator, behind in college classes, adjust study plan" />
+  <link rel="canonical" href="https://classtracks.app/blog/behind-on-study-plan/" />
+
+  <meta property="og:site_name" content="ClassTrack" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Behind on Your Study Plan? How to Catch Up Without Starting Over" />
+  <meta property="og:description" content="Count what's left, pick one or two of five fixes and rebuild only the remaining days. Free catch-up calculator included." />
+  <meta property="og:url" content="https://classtracks.app/blog/behind-on-study-plan/" />
+  <meta property="og:image" content="https://classtracks.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-11-14" />
+  <meta property="article:modified_time" content="2026-11-14" />
+  <meta property="article:author" content="https://classtracks.app/blog/author/prince-kumar/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Behind on Your Study Plan? How to Catch Up — ClassTrack" />
+  <meta name="twitter:description" content="Five ways to fix a study plan that slipped, a worked example and a free catch-up calculator." />
+  <meta name="twitter:image" content="https://classtracks.app/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="../../fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" /></noscript>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="icon" type="image/png" href="../../logo-96.png" />
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://classtracks.app/blog/behind-on-study-plan/#article",
+        "headline": "Behind on Your Study Plan? How to Catch Up Without Starting Over",
+        "description": "A guide for students who have fallen behind on a study plan: why plans slip (Buehler et al. 1994), what not to do, a free catch-up calculator, five ways to close the gap between work left and time left, how to decide what to cut (Dunlosky et al. 2013), how to re-plan in ClassTrack's study planner on Android or the web, a worked example, and how to make the new plan stick (Gollwitzer & Sheeran 2006; Cepeda et al. 2006; Lally et al. 2010; Dai, Milkman & Riis 2014).",
+        "author": { "@id": "https://classtracks.app/blog/author/prince-kumar/#person" },
+        "reviewedBy": { "@id": "https://classtracks.app/#organization" },
+        "publisher": { "@id": "https://classtracks.app/#organization" },
+        "datePublished": "2026-11-14",
+        "dateModified": "2026-11-14",
+        "mainEntityOfPage": { "@id": "https://classtracks.app/blog/behind-on-study-plan/#webpage" },
+        "image": ["https://classtracks.app/og-image.png"],
+        "inLanguage": "en",
+        "audience": { "@type": "EducationalAudience", "educationalRole": "student", "audienceType": "School, college and university students worldwide" },
+        "about": [{ "@type": "Thing", "name": "Study planning" }, { "@type": "Thing", "name": "Exam preparation" }, { "@type": "Thing", "name": "Planning fallacy" }],
+        "citation": [
+          "Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the \"planning fallacy\": Why people underestimate their task completion times. Journal of Personality and Social Psychology, 67(3), 366-381.",
+          "Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology, 40(6), 998-1009.",
+          "Dai, H., Milkman, K. L., & Riis, J. (2014). The fresh start effect: Temporal landmarks motivate aspirational behavior. Management Science, 60(10), 2563-2582.",
+          "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). Improving students' learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4-58.",
+          "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354-380.",
+          "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119."
+        ],
+        "mentions": [{ "@id": "https://classtracks.app/#app" }]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://classtracks.app/blog/behind-on-study-plan/#webpage",
+        "url": "https://classtracks.app/blog/behind-on-study-plan/",
+        "name": "Behind on Your Study Plan? How to Catch Up Without Starting Over (+ Catch-Up Calculator)",
+        "isPartOf": { "@type": "Blog", "@id": "https://classtracks.app/blog/", "name": "ClassTrack Guides" },
+        "datePublished": "2026-11-14",
+        "dateModified": "2026-11-14",
+        "lastReviewed": "2026-11-14",
+        "inLanguage": "en",
+        "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".tldr", ".keytakeaways", "#faq"] },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://classtracks.app/" },
+            { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://classtracks.app/blog/" },
+            { "@type": "ListItem", "position": 3, "name": "Behind on Your Study Plan?", "item": "https://classtracks.app/blog/behind-on-study-plan/" }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://classtracks.app/blog/author/prince-kumar/#person",
+        "name": "Prince Kumar",
+        "url": "https://classtracks.app/blog/author/prince-kumar/",
+        "image": "https://classtracks.app/blog/author-prince.svg",
+        "jobTitle": "Writer & data analyst",
+        "sameAs": ["https://princekumar.me/", "https://www.linkedin.com/in/princekumarr007/", "https://x.com/Princek26161487", "https://www.instagram.com/prince___0.1/"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://classtracks.app/#organization",
+        "name": "ClassTrack",
+        "url": "https://classtracks.app/",
+        "logo": "https://classtracks.app/logo.png",
+        "email": "support@classtracks.app",
+        "areaServed": "Worldwide",
+        "publishingPrinciples": "https://classtracks.app/editorial-policy/"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://classtracks.app/#app",
+        "name": "ClassTrack",
+        "identifier": "com.classtracks.app",
+        "operatingSystem": "Android, Web",
+        "applicationCategory": "EducationApplication",
+        "url": "https://classtracks.app/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.classtracks.app",
+        "publisher": { "@id": "https://classtracks.app/#organization" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How do I catch up when I'm behind on my study plan?", "acceptedAnswer": { "@type": "Answer", "text": "Count the topics you have left and estimate the minutes they need, then compare that with the study time left before your deadline. Close the gap with one or two fixes: study a little more each day, add a study day, move the deadline if you can, drop topics you already know, or cut low-value topics. Then rebuild only the remaining days and keep finished topics as they are." } },
+          { "@type": "Question", "name": "Should I start my study plan over?", "acceptedAnswer": { "@type": "Answer", "text": "No. Keep the topics you have finished and re-plan only what is left. Starting from day 1 throws away progress and planning time, and it usually leads to an even tighter plan." } },
+          { "@type": "Question", "name": "How many hours a day should I study to catch up?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the minutes of work left (plus a 20% buffer) by the number of study days left. If the answer is far above what you can sustain, don't just study longer. Combine a modest increase with dropping topics you already know or cutting low-value ones, and never trade away sleep to catch up." } },
+          { "@type": "Question", "name": "What should I cut if I don't have time for everything?", "acceptedAnswer": { "@type": "Answer", "text": "Rank the remaining topics by how many marks they carry, whether later topics depend on them, and how weak you are in them. Cut from the bottom: low-mark, standalone topics you already partly know. Keep practice testing in the plan, because it is one of the most effective study techniques." } },
+          { "@type": "Question", "name": "Is it okay to miss a day of studying?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. In a study of habit formation, missing one opportunity did not materially affect people's progress (Lally et al., 2010). What matters is getting back to the plan the next day rather than treating one missed day as failure." } },
+          { "@type": "Question", "name": "How do I reschedule a study plan in ClassTrack?", "acceptedAnswer": { "@type": "Answer", "text": "Open the plan in Planner. For a single missed day, open that day and choose Reschedule remaining plan, which spreads unfinished topics out again from today. For bigger changes, choose Adjust your plan and pick what changed, such as I have more time, I have less time, Change my deadline, I already know some topics, I want to skip some topics or Rebuild the remaining plan. It works in the Android app and the web app at app.classtracks.app." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PCJFGFXG"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="../../" class="brand" aria-label="ClassTrack home">
+        <span class="brand__logo">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <rect x="4" y="6" width="16" height="14" rx="2.6" fill="#fff"/><path d="M4 9a2.6 2.6 0 0 1 2.6-2.6h10.8A2.6 2.6 0 0 1 20 9v1.8H4Z" fill="#312C9D"/><rect x="8.3" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/><rect x="13.8" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/>
+            <path d="M8 13.4l2.7 2.7L16.4 10.2" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">ClassTrack</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="../../#features">Features</a>
+        <a href="../../#bunk">Bunk calculator</a>
+        <a href="../../#pricing">Pricing</a>
+        <a href="../../support/">Support</a>
+        <a href="https://app.classtracks.app/" class="nav__web">Sign in on the web</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="https://app.classtracks.app/" class="btn btn--ghost">Sign in</a>
+        <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener" class="btn btn--primary magnetic" data-magnetic>Get the app</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article">
+      <div class="container article__inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="../../">Home</a><span class="sep">/</span><a href="../">Guides</a><span class="sep">/</span><span>Behind on Your Study Plan?</span>
+        </nav>
+        <span class="pill"><span class="ms">restart_alt</span> Study planning</span>
+        <h1>Behind on Your Study Plan? How to Catch Up Without Starting Over</h1>
+        <div class="article__meta">
+          <span><span class="ms">schedule</span> 9 min read</span>
+          <span><span class="ms">update</span> Updated November 2026</span>
+          <span><span class="ms">verified</span> By <a href="../author/prince-kumar/">Prince Kumar</a></span>
+        </div>
+
+        <div class="article__body">
+          <div class="tldr">
+            <h2>Quick answer</h2>
+            <p><strong>Don't start over, and don't try to cram the missed days into one night.</strong> Count the topics you have left, estimate the minutes they need, and compare that with the study time left before your deadline. Then close the gap with one or two of five fixes: <strong>study a little more each day, add a study day, move the deadline, drop topics you already know, or cut low-value topics</strong>. Rebuild only the remaining days and keep what you've finished. Missing a day is normal. In a study of habit formation, missing one opportunity didn't materially affect people's progress (Lally et al., 2010). Use the free <a href="#calculator">catch-up calculator</a> to see which fix works for your numbers.</p>
+          </div>
+
+          <p>It's day 6 of a 14-day plan and you're three days behind. The usual reactions both make things worse: abandon the plan, or stay up late to "catch up" all at once. A study plan is a guess about the future, and guesses are often wrong. The useful skill isn't making a perfect plan. It's fixing the plan quickly when it slips, so you lose minutes instead of days.</p>
+
+          <div class="guide-toc" aria-label="Table of contents">
+            <strong>On this page</strong>
+            <ol>
+              <li><a href="#why">Why study plans fall behind</a></li>
+              <li><a href="#dont">Three things not to do</a></li>
+              <li><a href="#calculator">Free catch-up calculator</a></li>
+              <li><a href="#fixes">The five ways to fix a plan</a></li>
+              <li><a href="#cut">How to decide what to cut</a></li>
+              <li><a href="#classtrack">Re-plan in ClassTrack, step by step</a></li>
+              <li><a href="#example">A worked example</a></li>
+              <li><a href="#stick">Make the new plan stick</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ol>
+          </div>
+
+          <h2 id="why">Why study plans fall behind</h2>
+          <ul>
+            <li><strong>We underestimate how long things take.</strong> In a classic study, students predicted they'd finish their honours thesis in about 34 days. They took about 56. Even their "everything goes wrong" estimate, about 49 days, was too short (Buehler, Griffin &amp; Ross, 1994). Researchers call this the planning fallacy.</li>
+            <li><strong>The plan says what, but not when.</strong> "Revise physics this week" is easy to push back. "Physics, waves, Tuesday 4 pm in the library" is much harder to skip.</li>
+            <li><strong>There's no slack.</strong> If the plan uses every free hour, one sick day or extra work shift breaks it.</li>
+            <li><strong>Life happens.</strong> Illness, family, a forgotten assignment, a topic that turns out to be twice as hard.</li>
+          </ul>
+          <div class="callout callout--info">
+            <span class="ms" aria-hidden="true">psychology</span>
+            <p><strong>Falling behind means your estimate was off, not that you can't do it.</strong> Treat it as new information about how long your topics really take, and use that number in the new plan.</p>
+          </div>
+
+          <h2 id="dont">Three things not to do</h2>
+          <ol>
+            <li><strong>Don't restart from day 1.</strong> You throw away the topics you've finished and the time you spent planning. Keep finished topics as they are and re-plan only what's left.</li>
+            <li><strong>Don't pay for catch-up hours with sleep.</strong> Sleep loss makes it harder to form new memories, so late-night catch-up sessions stick poorly. See <a href="../should-you-pull-an-all-nighter/">should you pull an all-nighter</a> for the research.</li>
+            <li><strong>Don't wait until Monday to restart.</strong> People are more likely to start on goals after a "fresh start" such as a new week or month (Dai, Milkman &amp; Riis, 2014). Use that, but in a small way: re-plan tonight and treat tomorrow as day 1 of the new plan, instead of writing off the rest of the week.</li>
+          </ol>
+
+          <h2 id="calculator">Free catch-up calculator</h2>
+          <p>Enter what's left and how much time you have. The calculator tells you whether you can still finish and, if not, how big each fix would need to be.</p>
+          <div class="tool" id="catchCalc">
+            <div class="tool__head">
+              <span class="tool__badge"><span class="ms">restart_alt</span></span>
+              <div>
+                <h3>Can I still finish my study plan?</h3>
+                <p>Everything runs in your browser. Nothing is sent or stored.</p>
+              </div>
+            </div>
+            <div class="tool__grid">
+              <div class="tool__field">
+                <label for="cuTopics">Topics left</label>
+                <input type="number" id="cuTopics" min="1" max="500" step="1" value="18" inputmode="numeric" />
+              </div>
+              <div class="tool__field">
+                <label for="cuMins">Minutes per topic</label>
+                <input type="number" id="cuMins" min="5" max="600" step="5" value="45" inputmode="numeric" />
+              </div>
+              <div class="tool__field">
+                <label for="cuDays">Days until the deadline</label>
+                <input type="number" id="cuDays" min="1" max="365" step="1" value="10" inputmode="numeric" />
+              </div>
+              <div class="tool__field">
+                <label for="cuWeek">Study days per week</label>
+                <select id="cuWeek">
+                  <option value="4">4 days</option>
+                  <option value="5">5 days</option>
+                  <option value="6" selected>6 days</option>
+                  <option value="7">7 days</option>
+                </select>
+              </div>
+              <div class="tool__field">
+                <label for="cuDaily">Minutes you can study a day</label>
+                <input type="number" id="cuDaily" min="10" max="720" step="5" value="60" inputmode="numeric" />
+              </div>
+              <div class="tool__field">
+                <label for="cuBuffer">Safety buffer</label>
+                <select id="cuBuffer">
+                  <option value="0">None</option>
+                  <option value="0.1">10%</option>
+                  <option value="0.2" selected>20% (recommended)</option>
+                </select>
+              </div>
+            </div>
+            <div class="tool__result" id="cuResult" role="status" aria-live="polite">
+              <span class="big">-</span>
+              <span class="sub">Enter your numbers.</span>
+              <ul class="split-list" id="cuList"></ul>
+            </div>
+          </div>
+          <script>
+          (function () {
+            var ids = ['cuTopics', 'cuMins', 'cuDays', 'cuWeek', 'cuDaily', 'cuBuffer'];
+            var el = {}; ids.forEach(function (id) { el[id] = document.getElementById(id); });
+            var out = document.getElementById('cuResult'), big = out.querySelector('.big'), sub = out.querySelector('.sub'), list = document.getElementById('cuList');
+            function val(id, min, max) { var v = parseFloat(el[id].value); if (!isFinite(v)) v = min; return Math.min(max, Math.max(min, v)); }
+            function dur(m) { m = Math.round(m); var h = Math.floor(m / 60), r = m % 60; return h ? h + ' h' + (r ? ' ' + r + ' min' : '') : r + ' min'; }
+            function li(label, value) {
+              var e = document.createElement('li'), a = document.createElement('span'), b = document.createElement('b');
+              a.textContent = label; b.textContent = value; e.appendChild(a); e.appendChild(b); list.appendChild(e);
+            }
+            function update() {
+              list.innerHTML = '';
+              var topics = Math.round(val('cuTopics', 1, 500)), per = val('cuMins', 5, 600), days = Math.round(val('cuDays', 1, 365));
+              var week = parseInt(el.cuWeek.value, 10), daily = val('cuDaily', 10, 720), buf = parseFloat(el.cuBuffer.value);
+              var perTopic = per * (1 + buf), need = topics * perTopic;
+              var studyDays = Math.max(1, Math.floor(days * week / 7));
+              var have = studyDays * daily;
+              li('Work left (with buffer)', dur(need));
+              li('Study days left', String(studyDays));
+              li('Time you have at your pace', dur(have));
+              if (have >= need) {
+                var daysUsed = Math.ceil(need / daily);
+                out.setAttribute('data-state', 'good');
+                big.textContent = 'You can still finish';
+                li('Study days you\u2019ll need', String(daysUsed));
+                sub.textContent = 'At ' + Math.round(daily) + ' minutes a day you\u2019ll use ' + daysUsed + ' of your ' + studyDays + ' study days. Rebuild the remaining days and keep the spare ones as a buffer.';
+                return;
+              }
+              var short = need - have;
+              var perDay = Math.ceil(need / studyDays / 5) * 5;
+              var cut = Math.min(topics, Math.ceil(short / perTopic));
+              var daysNeeded = Math.ceil(need / daily);
+              var calNeeded = Math.ceil(daysNeeded * 7 / week);
+              out.setAttribute('data-state', 'bad');
+              big.textContent = 'You\u2019re short by ' + dur(short);
+              li('Fix 1: study this much a day', perDay + ' min');
+              li('Fix 2: drop or mark known', cut + (cut === 1 ? ' topic' : ' topics'));
+              li('Fix 3: deadline at your pace', 'in ' + calNeeded + ' days');
+              sub.textContent = 'Each line closes the whole gap on its own. Most students mix two smaller fixes, for example a bit more time a day plus a few topics marked as known.';
+            }
+            ids.forEach(function (id) { el[id].addEventListener('input', update); el[id].addEventListener('change', update); });
+            update();
+          })();
+          </script>
+          <p><strong>How it's calculated:</strong> work left = topics × minutes per topic, plus the buffer. Study days left = days until the deadline × study days per week ÷ 7, rounded down so the plan stays realistic. Fix 1 divides the work left by your study days. Fix 2 counts how many topics you'd need to remove to fit your current pace. Fix 3 shows how many calendar days you'd need at your current pace, which only helps if your deadline can move. Use your real minutes per topic: if your last few topics took an hour each, enter 60, not the 40 you planned.</p>
+
+          <h2 id="fixes">The five ways to fix a plan</h2>
+          <p>There are only a handful of ways to close the gap between work left and time left. Each one matches an option in ClassTrack's study planner.</p>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Fix</th><th scope="col">Use it when</th><th scope="col">Trade-off</th><th scope="col">In ClassTrack</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">1. Study more each day</th><td>You have spare time coming up, like a free weekend or a lighter week.</td><td>Long days get tiring. Keep sessions short, with breaks.</td><td><em>I have more time</em></td></tr>
+                <tr><th scope="row">2. Add a study day</th><td>You kept a day free that you could use.</td><td>You lose rest. Keep at least one day off a week.</td><td>Change the plan's study days</td></tr>
+                <tr><th scope="row">3. Move the deadline</th><td>The date is yours to set: a self-set goal, a later exam sitting or an agreed extension.</td><td>Not possible for a fixed exam date.</td><td><em>Change my deadline</em></td></tr>
+                <tr><th scope="row">4. Drop topics you already know</th><td>You've covered some topics in class or earlier revision.</td><td>Only honest if you can explain them without notes. Test yourself first.</td><td><em>I already know some topics</em></td></tr>
+                <tr><th scope="row">5. Cut low-value topics</th><td>Time is fixed and still too short.</td><td>You accept some risk on those topics.</td><td><em>I want to skip some topics</em></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Two more options cover the other common situations. If you have <em>less</em> time than planned, <em>I have less time</em> eases the pace and spreads topics further out, so the finish date moves later. If a lot has changed, <em>Rebuild the remaining plan</em> recreates the schedule for everything that's left.</p>
+
+          <h2 id="cut">How to decide what to cut</h2>
+          <p>When time is fixed, cutting is often the only honest fix. Rank the remaining topics on three questions:</p>
+          <ol>
+            <li><strong>How many marks does it carry?</strong> Check the syllabus weighting and past papers. Topics that come up every year go first.</li>
+            <li><strong>Do later topics depend on it?</strong> Foundations stay, even if they carry few marks themselves.</li>
+            <li><strong>How weak are you in it?</strong> Spend three minutes writing everything you know about the topic without notes. That's the <a href="../blurting-method/">blurting method</a>. If you can explain it well, mark it as known.</li>
+          </ol>
+          <p>Then cut from the bottom of the list: low-mark, standalone topics you already partly know. If you're unsure what carries marks, ask your lecturer or tutor. It's a normal question.</p>
+          <div class="callout callout--tip">
+            <span class="ms" aria-hidden="true">lightbulb</span>
+            <p><strong>Cut topics, not techniques.</strong> When time is short, it's tempting to just reread notes. A review of 10 common study techniques rated practice testing and spreading study over time as the two most useful, and rereading and highlighting as low (Dunlosky et al., 2013). Keep self-testing in the new plan.</p>
+          </div>
+
+          <h2 id="classtrack">Re-plan in ClassTrack, step by step</h2>
+          <p>ClassTrack's study planner has these fixes built in, so re-planning takes a couple of minutes instead of an evening. It works the same in the Android app and in the web app at <a href="https://app.classtracks.app/">app.classtracks.app</a>. The web version is handy here: on a laptop you can see the whole plan and your week calendar at the same time.</p>
+          <ol>
+            <li><strong>Open your plan.</strong> Go to <em>Planner</em> and choose the plan. The overview shows your progress, the topics, the estimated time, your study days and the date you'll finish.</li>
+            <li><strong>Missed a single day?</strong> Open that day and choose <em>Reschedule remaining plan</em>. Every unfinished topic is spread out again from today, using your study days and daily time. Finished topics stay as they are.</li>
+            <li><strong>Bigger change?</strong> Choose <em>Adjust your plan</em> and pick what changed: <em>I have more time</em>, <em>I have less time</em>, <em>Change my deadline</em>, <em>I already know some topics</em>, <em>I want to skip some topics</em> or <em>Rebuild the remaining plan</em>.</li>
+            <li><strong>Compare before you commit.</strong> ClassTrack shows your current plan next to the updated plan, with the new estimated completion date. Choose <em>Update Plan</em> if it works for you.</li>
+            <li><strong>Tick topics off as you go,</strong> on your phone or your laptop. Progress syncs between them because it's the same account.</li>
+          </ol>
+          <p>New to the web version? Our guide to using an <a href="../online-study-planner/">online study planner</a> walks through the full setup, including keyboard shortcuts.</p>
+
+          <h2 id="example">A worked example</h2>
+          <p>Priya has a chemistry exam in 10 days. Her plan has 18 topics left, each takes her about 45 minutes, she studies 6 days a week and she can manage 60 minutes a day. These are the calculator's default numbers.</p>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Step</th><th scope="col">Working</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Work left</th><td>18 topics × 45 min = 810 min, plus a 20% buffer</td><td>972 min (about 16 hours)</td></tr>
+                <tr><th scope="row">Study days left</th><td>10 days × 6 ÷ 7 = 8.6, rounded down</td><td>8 days</td></tr>
+                <tr><th scope="row">Time at her pace</th><td>8 days × 60 min</td><td>480 min</td></tr>
+                <tr><th scope="row">Gap</th><td>972 − 480</td><td>492 min short</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>No single fix works well. Studying about 125 minutes a day would double her load. Cutting 10 of 18 topics is too risky. And the exam date is fixed. So she mixes three smaller fixes:</p>
+          <ul>
+            <li>A 3-minute blurt on each topic shows she can already explain 3 of them, so she <strong>marks them as known</strong>.</li>
+            <li>Past papers show 2 topics rarely come up, so she <strong>cuts them</strong>.</li>
+            <li>She <strong>raises her daily time to 90 minutes</strong>, in two 45-minute sessions.</li>
+          </ul>
+          <p>Now she has 13 topics × 45 min × 1.2 = 702 minutes of work and 8 × 90 = 720 minutes of time. The plan fits, with the buffer still in place.</p>
+
+          <h2 id="stick">Make the new plan stick</h2>
+          <ul>
+            <li><strong>Give each session a time and a place.</strong> "If it's 4 pm on Tuesday, I study waves in the library." Plans in this if-then form had a medium-to-large effect on reaching goals across 94 studies (d = .65; Gollwitzer &amp; Sheeran, 2006).</li>
+            <li><strong>Keep the buffer.</strong> The planning fallacy didn't go away because you re-planned once. Leave about 20% of your study time unplanned.</li>
+            <li><strong>Spread reviews out.</strong> A review of 317 experiments found that spacing study sessions apart beats massing them together for long-term memory (Cepeda et al., 2006). Even in a tight plan, come back to each topic briefly a few days after you first study it.</li>
+            <li><strong>Check the plan every few days.</strong> A 5-minute look on your laptop or phone catches a slip while it's one day, not five.</li>
+            <li><strong>Don't treat a missed day as failure.</strong> In Lally et al. (2010), people building a daily habit took a median of 66 days to make it automatic, and missing one opportunity didn't materially affect their progress. Get back to the plan the next day.</li>
+          </ul>
+          <p>For a full exam schedule from scratch, use the <a href="../study-plan-for-exams/">exam study planner</a>. If the reason you're behind is putting things off, read <a href="../how-to-stop-procrastinating/">how to stop procrastinating</a>.</p>
+
+          <h2 id="how-we-checked">How we checked this guide</h2>
+          <p>Research figures come from the published abstracts and summaries of the studies in the sources section, and we kept each claim to what those sources state. The ClassTrack steps describe the study planner as it worked in the Android app and at app.classtracks.app in November 2026. The calculator's rules are simple estimates, not predictions, so treat its numbers as a starting point. <strong>Disclosure:</strong> ClassTrack publishes this guide and makes the app it describes. Read our <a href="../../editorial-policy/">editorial policy</a> to see how we research and update guides.</p>
+
+          <div class="keytakeaways">
+            <h2>Key takeaways</h2>
+            <ul>
+              <li>Don't restart and don't cram. Keep finished topics and re-plan only what's left.</li>
+              <li>Compare work left (with a 20% buffer) with study time left. The gap tells you how big the fix must be.</li>
+              <li>Five fixes close the gap: more time a day, an extra study day, a later deadline, dropping known topics, or cutting low-value ones. Mixing two small fixes usually works best.</li>
+              <li>Cut topics, not techniques. Keep self-testing and spaced reviews in the new plan.</li>
+              <li>Missing a day is normal. Get back to the plan the next day.</li>
+            </ul>
+          </div>
+
+          <div class="article-cta reveal">
+            <h2>Re-plan in two minutes, not two hours</h2>
+            <p><strong>ClassTrack's</strong> free study planner turns a subject or syllabus into a day-by-day plan, and re-plans the remaining days when you miss one. Use it in your browser or on your phone, with the same account.</p>
+            <a href="https://app.classtracks.app/" class="btn btn--primary btn--lg magnetic" data-magnetic>Open the web app</a>
+            <p class="article-cta__alt">On your phone? <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">Get ClassTrack on Google Play</a></p>
+          </div>
+
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <div class="faq">
+              <details class="faq__item reveal" open>
+                <summary>How do I catch up when I'm behind on my study plan?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Count the topics you have left and estimate their minutes, then compare that with the study time before your deadline. Close the gap with one or two fixes: a little more time each day, an extra study day, a later deadline if possible, dropping topics you already know, or cutting low-value ones. Rebuild only the remaining days.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Should I start my study plan over?<span class="faq__ic"></span></summary>
+                <div class="faq__a">No. Keep the topics you've finished and re-plan only what's left. Starting from day 1 throws away progress and usually leads to an even tighter plan.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>How many hours a day should I study to catch up?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Divide the minutes of work left, plus a 20% buffer, by the study days left. If that's far more than you can keep up, combine a modest increase with dropping known or low-value topics. Don't trade away sleep to catch up.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>What should I cut if I don't have time for everything?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Rank topics by marks, by whether later topics depend on them, and by how weak you are in them. Cut low-mark, standalone topics you already partly know. Keep practice testing in the plan.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Is it okay to miss a day of studying?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Yes. In a study of habit formation, missing one opportunity didn't materially affect progress (Lally et al., 2010). Get back to the plan the next day.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>How do I reschedule a study plan in ClassTrack?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Open the plan in Planner. For one missed day, open that day and choose <em>Reschedule remaining plan</em>. For bigger changes, choose <em>Adjust your plan</em> and pick what changed. It works in the Android app and at <a href="https://app.classtracks.app/">app.classtracks.app</a>.</div>
+              </details>
+            </div>
+          </section>
+
+          <h2 id="sources">Sources</h2>
+          <ul>
+            <li>Buehler, R., Griffin, D., &amp; Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. <em>Journal of Personality and Social Psychology, 67</em>(3), 366–381.</li>
+            <li>Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., &amp; Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. <em>European Journal of Social Psychology, 40</em>(6), 998–1009. <a href="https://onlinelibrary.wiley.com/doi/10.1002/ejsp.674" target="_blank" rel="noopener">Wiley</a>.</li>
+            <li>Dai, H., Milkman, K. L., &amp; Riis, J. (2014). The fresh start effect: Temporal landmarks motivate aspirational behavior. <em>Management Science, 60</em>(10), 2563–2582.</li>
+            <li>Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., &amp; Willingham, D. T. (2013). Improving students' learning with effective learning techniques. <em>Psychological Science in the Public Interest, 14</em>(1), 4–58.</li>
+            <li>Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., &amp; Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. <em>Psychological Bulletin, 132</em>(3), 354–380. <a href="https://pubmed.ncbi.nlm.nih.gov/16719566" target="_blank" rel="noopener">PubMed</a>.</li>
+            <li>Gollwitzer, P. M., &amp; Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. <em>Advances in Experimental Social Psychology, 38</em>, 69–119.</li>
+          </ul>
+
+          <div class="author-box">
+            <img class="author-box__avatar" src="../author-prince.svg" width="58" height="58" loading="lazy" alt="Illustration of Prince Kumar" />
+            <div class="author-box__body">
+              <div class="author-box__name"><a href="../author/prince-kumar/">Prince Kumar</a></div>
+              <div class="author-box__role">Writer · MBA student &amp; data analyst</div>
+              <p class="author-box__bio">Prince Kumar is an MBA student at Dr. B.R. Ambedkar University Delhi and a Google-certified data analyst. He writes ClassTrack's guides for students around the world and checks every fact against primary sources. <strong>Disclosure:</strong> ClassTrack makes a student planner app. <a href="../../editorial-policy/">Editorial policy</a>.</p>
+              <div class="author-box__links">
+                <a href="https://www.linkedin.com/in/princekumarr007/" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> LinkedIn</a>
+                <a href="https://x.com/Princek26161487" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> X (Twitter)</a>
+                <a href="https://princekumar.me/" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> Website</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="related">
+            <h2>Related guides</h2>
+            <div class="related__grid">
+              <a href="../online-study-planner/"><span class="ms">laptop_mac</span> Online Study Planner</a>
+              <a href="../study-plan-for-exams/"><span class="ms">event_note</span> Study Plan for Exams</a>
+              <a href="../how-to-stop-procrastinating/"><span class="ms">hourglass_top</span> How to Stop Procrastinating</a>
+              <a href="../blurting-method/"><span class="ms">edit_note</span> The Blurting Method</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="../../" class="brand">
+          <span class="brand__logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+              <rect x="4" y="6" width="16" height="14" rx="2.6" fill="#fff"/><path d="M4 9a2.6 2.6 0 0 1 2.6-2.6h10.8A2.6 2.6 0 0 1 20 9v1.8H4Z" fill="#312C9D"/><rect x="8.3" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/><rect x="13.8" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/>
+              <path d="M8 13.4l2.7 2.7L16.4 10.2" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__name">ClassTrack</span>
+        </a>
+        <p>Your entire student life, on track.</p>
+      </div>
+      <nav class="footer__col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="../../#features">Features</a>
+        <a href="../../#bunk">Bunk calculator</a>
+        <a href="../../discounts/">Student discounts</a>
+        <a href="../../#pricing">Pricing</a>
+      </nav>
+      <nav class="footer__col" aria-label="Guides">
+        <h3>Guides</h3>
+        <a href="../study-plan-for-exams/">Exam study planner</a>
+        <a href="../online-study-planner/">Online study planner</a>
+        <a href="../best-study-planner/">Best study planner</a>
+        <a href="../">All guides</a>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h3>Company</h3>
+        <a href="../../#hero">About</a>
+        <a href="../../editorial-policy/">Editorial policy</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../terms/">Terms</a>
+        <a href="../../support/">Support</a>
+        <a href="../../partners/">Partner with us</a>
+      </nav>
+      <nav class="footer__col" aria-label="Get the app">
+        <h3>Get the app</h3>
+        <a href="../../#get" data-ios-waitlist>App Store (coming soon)</a>
+        <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://app.classtracks.app/">Web app</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> ClassTrack. Made for students.</span>
+      <span class="footer__made">Crafted with <span class="ms ms--fill">favorite</span> for students</span>
+    </div>
+  </footer>
+
+  <script src="../../script.js" defer></script>
+  <script src="../tools.js" defer></script>
+</body>
+</html>
