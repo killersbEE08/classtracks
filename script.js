@@ -435,6 +435,10 @@
       document.querySelector('link[rel="apple-touch-icon"]');
     var logo = iconLink ? iconLink.getAttribute('href') : 'logo.png';
 
+    // iPhone/iPad: the iOS app isn't out yet, so offer the web app instead of Google Play.
+    var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
     var bar = document.createElement('div');
     bar.className = 'appbanner';
     bar.setAttribute('role', 'complementary');
@@ -443,8 +447,11 @@
       '<button class="appbanner__close" type="button" aria-label="Dismiss">&times;</button>' +
       '<img class="appbanner__icon" src="' + logo + '" alt="ClassTrack" width="42" height="42" />' +
       '<div class="appbanner__txt"><strong>ClassTrack</strong>' +
-      '<small><span class="ms ms--fill">star</span> 4.8 · Free on Google Play</small></div>' +
-      '<a class="appbanner__cta" href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">GET</a>';
+      (isIOS
+        ? '<small>Free · Use it in Safari today</small></div>' +
+          '<a class="appbanner__cta" href="https://app.classtracks.app/">OPEN</a>'
+        : '<small><span class="ms ms--fill">star</span> 4.8 · Free on Google Play</small></div>' +
+          '<a class="appbanner__cta" href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">GET</a>');
 
     document.body.appendChild(bar);
     document.body.classList.add('has-appbanner');
@@ -465,6 +472,7 @@
     var KEY = '9af6f644-51d3-44fe-a5e7-ce1b529c124e'; // Web3Forms public access key
     var DONE_KEY = 'ct_ios_waitlist';
     var PLAY = 'https://play.google.com/store/apps/details?id=com.classtracks.app';
+    var WEB = 'https://app.classtracks.app/';
     var dlg = null;
 
     function track() {
@@ -481,7 +489,7 @@
         '<div class="waitlist__ic" aria-hidden="true"><span class="ms ms--fill">phone_iphone</span></div>' +
         '<div class="waitlist__form-view">' +
           '<h2 id="waitlistTitle">ClassTrack for iPhone is coming</h2>' +
-          '<p class="waitlist__lead">Join the iOS waitlist and we\u2019ll email you the day it lands on the App Store.</p>' +
+          '<p class="waitlist__lead">Join the iOS waitlist and we\u2019ll email you the day it lands on the App Store. Can\u2019t wait? <a href="' + WEB + '">Use ClassTrack in Safari today</a>.</p>' +
           '<form class="form waitlist__form" novalidate>' +
             '<input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true" />' +
             '<div class="field"><label for="wlEmail">Email</label>' +
@@ -499,9 +507,10 @@
         '</div>' +
         '<div class="waitlist__done-view" hidden>' +
           '<h2>You\u2019re on the list! \uD83C\uDF89</h2>' +
-          '<p class="waitlist__lead">We\u2019ll email you as soon as ClassTrack is live on the App Store. On Android? You can use it today.</p>' +
+          '<p class="waitlist__lead">We\u2019ll email you as soon as ClassTrack is live on the App Store. Until then, you can use it in your browser with the same account.</p>' +
           '<div class="waitlist__done-actions">' +
-            '<a class="btn btn--primary" href="' + PLAY + '" target="_blank" rel="noopener"><span class="ms">download</span> Get it on Google Play</a>' +
+            '<a class="btn btn--primary" href="' + WEB + '">Open the web app</a>' +
+            '<a class="btn btn--soft" href="' + PLAY + '" target="_blank" rel="noopener">Google Play</a>' +
             '<button type="button" class="btn btn--soft waitlist__again">Use another email</button>' +
           '</div>' +
         '</div>';
