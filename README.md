@@ -12,7 +12,7 @@ Static (HTML/CSS/JS) — no build step, deploys anywhere.
 /support/         → support/index.html (contact form)
 /contact/         → contact/index.html
 /partners/        → partners/index.html (brand partnerships, prince@classtracks.app)
-/write-for-us/    → write-for-us/index.html (guest post guidelines)
+/write-for-us/    → write-for-us/index.html (paid guest post guidelines)
 /privacy/         → privacy/index.html
 /terms/           → terms/index.html
 /404.html         → custom not-found page
