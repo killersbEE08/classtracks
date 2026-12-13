@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Analytics (GTM + Meta Pixel) — loaded on the visitor's first scroll/tap/key/mouse move, or 10s
+       after page load, so they never slow down the first paint. Events fired before that are queued. -->
+  <script>
+  (function (w, d) {
+    w.dataLayer = w.dataLayer || [];
+    w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    var n = w.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+    if (!w._fbq) w._fbq = n; n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+    fbq('init', '1051868494559436');
+    fbq('track', 'PageView');
+    var done = false, evs = ['pointerdown', 'keydown', 'scroll', 'touchstart', 'mousemove'];
+    function add(src, attrs) {
+      var s = d.createElement('script'); s.async = true; s.src = src;
+      for (var k in attrs || {}) s.setAttribute(k, attrs[k]);
+      d.head.appendChild(s);
+    }
+    function go() {
+      if (done) return; done = true;
+      evs.forEach(function (e) { w.removeEventListener(e, go); });
+      add('https://www.googletagmanager.com/gtm.js?id=GTM-PCJFGFXG');
+      add('https://connect.facebook.net/en_US/fbevents.js');
+    }
+    evs.forEach(function (e) { w.addEventListener(e, go, { passive: true }); });
+    w.addEventListener('load', function () { setTimeout(go, 10000); });
+  })(window, document);
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+  src="https://www.facebook.com/tr?id=1051868494559436&ev=PageView&noscript=1"/></noscript>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Does Music Help You Study? What the Research Says + Free Sound Picker</title>
+  <meta name="description" content="Does music help you study? Lyrics hurt reading and memorising, but music can lift your mood before you start and help with routine tasks. What research says about lo-fi, classical, white and brown noise, plus a free study sound picker." />
+  <meta name="theme-color" content="#6C5CE7" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Prince Kumar" />
+  <meta name="keywords" content="does music help you study, music while studying, is it good to listen to music while studying, best music for studying, lofi for studying, music with lyrics while studying, white noise for studying, brown noise for studying, classical music studying Mozart effect, study music for focus" />
+  <link rel="canonical" href="https://classtracks.app/blog/music-while-studying/" />
+
+  <meta property="og:site_name" content="ClassTrack" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Does Music Help You Study? What the Research Says" />
+  <meta property="og:description" content="Lyrics hurt reading and memorising. Music before you start and during routine work can help. Lo-fi, classical, white and brown noise explained, with a free study sound picker." />
+  <meta property="og:url" content="https://classtracks.app/blog/music-while-studying/" />
+  <meta property="og:image" content="https://classtracks.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="article:published_time" content="2026-12-13" />
+  <meta property="article:modified_time" content="2026-12-13" />
+  <meta property="article:author" content="https://classtracks.app/blog/author/prince-kumar/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Does Music Help You Study? What the Research Says — ClassTrack" />
+  <meta name="twitter:description" content="When music helps, when it hurts and what to play instead. Free study sound picker inside." />
+  <meta name="twitter:image" content="https://classtracks.app/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="../../fonts/material-symbols-rounded.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@500;600;700;800&amp;display=swap" /></noscript>
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="icon" type="image/png" href="../../logo-96.png" />
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+  <link rel="stylesheet" href="../../styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://classtracks.app/blog/music-while-studying/#article",
+        "headline": "Does Music Help You Study? What the Research Says",
+        "description": "An evidence-based guide to studying with music for school and university students: background music, speech and noise all slightly lower reading performance, and lyrics and intelligible speech distract most (Vasilev et al. 2018, 65 studies); lyrical music lowered reading comprehension whether students liked it or not (Perham & Currie 2014); vocal music disrupted verbal memory more than instrumental music (Salamé & Baddeley 1989); fast and loud music hurt reading (Thompson et al. 2012); music lifts mood and arousal before a task (Thompson et al. 2001) but there is no special Mozart effect (Pietschnig et al. 2010); music impaired complex tasks but helped simple ones (Gonzalez & Aiello 2019); moderate ambient noise helped creative tasks (Mehta et al. 2012); white and pink noise helped young people with ADHD a little but not others (Nigg et al. 2024); binaural beats evidence is inconsistent (Ingendoh et al. 2023); WHO-ITU safe listening levels; free study sound picker.",
+        "author": { "@id": "https://classtracks.app/blog/author/prince-kumar/#person" },
+        "reviewedBy": { "@id": "https://classtracks.app/#organization" },
+        "publisher": { "@id": "https://classtracks.app/#organization" },
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "mainEntityOfPage": { "@id": "https://classtracks.app/blog/music-while-studying/#webpage" },
+        "image": ["https://classtracks.app/og-image.png"],
+        "inLanguage": "en",
+        "audience": { "@type": "EducationalAudience", "educationalRole": "student", "audienceType": "School, college and university students worldwide" },
+        "about": [{ "@type": "Thing", "name": "Background music and studying" }, { "@type": "Thing", "name": "Concentration" }, { "@type": "Thing", "name": "Study environment" }],
+        "citation": [
+          "Vasilev, M. R., Kirkby, J. A., & Angele, B. (2018). Auditory distraction during reading: A Bayesian meta-analysis of a continuing controversy. Perspectives on Psychological Science, 13(5), 567-597.",
+          "Perham, N., & Currie, H. (2014). Does listening to preferred music improve reading comprehension performance? Applied Cognitive Psychology, 28(2), 279-284.",
+          "Salamé, P., & Baddeley, A. (1989). Effects of background music on phonological short-term memory. Quarterly Journal of Experimental Psychology, 41A(1), 107-122.",
+          "Kämpfe, J., Sedlmeier, P., & Renkewitz, F. (2011). The impact of background music on adult listeners: A meta-analysis. Psychology of Music, 39(4), 424-448.",
+          "Thompson, W. F., Schellenberg, E. G., & Letnic, A. K. (2012). Fast and loud background music disrupts reading comprehension. Psychology of Music, 40(6), 700-708.",
+          "Thompson, W. F., Schellenberg, E. G., & Husain, G. (2001). Arousal, mood, and the Mozart effect. Psychological Science, 12(3), 248-251.",
+          "Pietschnig, J., Voracek, M., & Formann, A. K. (2010). Mozart effect-Shmozart effect: A meta-analysis. Intelligence, 38(3), 314-323.",
+          "Gonzalez, M. F., & Aiello, J. R. (2019). More than meets the ear: Investigating how music affects cognitive task performance. Journal of Experimental Psychology: Applied, 25(3), 431-444.",
+          "Mehta, R., Zhu, R., & Cheema, A. (2012). Is noise always bad? Exploring the effects of ambient noise on creative cognition. Journal of Consumer Research, 39(4), 784-799.",
+          "Nigg, J. T., et al. (2024). Systematic review and meta-analysis: Do white noise or pink noise help with task performance in youth with attention-deficit/hyperactivity disorder or with elevated attention problems? Journal of the American Academy of Child & Adolescent Psychiatry, 63(8), 778-788.",
+          "Ingendoh, R. M., Posny, E. S., & Heine, A. (2023). Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. PLoS ONE, 18(5), e0286023.",
+          "World Health Organization & International Telecommunication Union (2019). Safe listening devices and systems: A WHO-ITU standard."
+        ],
+        "mentions": [{ "@id": "https://classtracks.app/#app" }]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://classtracks.app/blog/music-while-studying/#webpage",
+        "url": "https://classtracks.app/blog/music-while-studying/",
+        "name": "Does Music Help You Study? What the Research Says + Free Sound Picker",
+        "isPartOf": { "@type": "Blog", "@id": "https://classtracks.app/blog/", "name": "ClassTrack Guides" },
+        "datePublished": "2026-12-13",
+        "dateModified": "2026-12-13",
+        "lastReviewed": "2026-12-13",
+        "inLanguage": "en",
+        "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".tldr", ".keytakeaways", "#faq"] },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://classtracks.app/" },
+            { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://classtracks.app/blog/" },
+            { "@type": "ListItem", "position": 3, "name": "Does Music Help You Study?", "item": "https://classtracks.app/blog/music-while-studying/" }
+          ]
+        }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://classtracks.app/blog/music-while-studying/#howto",
+        "name": "How to use music while studying without hurting your marks",
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Match the sound to the task", "text": "Study in silence for reading, memorising, essay writing and hard problems. Save music you like for routine tasks such as making flashcards neat, formatting or organising notes." },
+          { "@type": "HowToStep", "position": 2, "name": "Use music before you start", "text": "If you feel flat or can't get started, play one or two upbeat songs you like for a few minutes, then switch to silence or quiet instrumental music when you begin." },
+          { "@type": "HowToStep", "position": 3, "name": "Drop the lyrics", "text": "Avoid songs with words, podcasts, TV and videos while you read or memorise, even songs you love. If you want sound, choose slow, instrumental music you already know." },
+          { "@type": "HowToStep", "position": 4, "name": "Keep it quiet", "text": "Keep the volume low enough to hear someone speaking to you at a normal voice. Fast, loud music hurt reading comprehension in experiments." },
+          { "@type": "HowToStep", "position": 5, "name": "Cover talking with steady sound", "text": "If people are talking near you, use earplugs or noise-cancelling headphones, or play steady rain, fan or white noise quietly. Steady sound distracts less than speech." },
+          { "@type": "HowToStep", "position": 6, "name": "Use music as a reward in breaks", "text": "Play anything you like in your breaks between focus sessions, then return to quiet for the next session." }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://classtracks.app/blog/author/prince-kumar/#person",
+        "name": "Prince Kumar",
+        "url": "https://classtracks.app/blog/author/prince-kumar/",
+        "image": "https://classtracks.app/blog/author-prince.svg",
+        "jobTitle": "Writer & data analyst",
+        "sameAs": ["https://princekumar.me/", "https://www.linkedin.com/in/princekumarr007/", "https://x.com/Princek26161487", "https://www.instagram.com/prince___0.1/"]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://classtracks.app/#organization",
+        "name": "ClassTrack",
+        "url": "https://classtracks.app/",
+        "logo": "https://classtracks.app/logo.png",
+        "email": "support@classtracks.app",
+        "areaServed": "Worldwide",
+        "publishingPrinciples": "https://classtracks.app/editorial-policy/"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://classtracks.app/#app",
+        "name": "ClassTrack",
+        "identifier": "com.classtracks.app",
+        "operatingSystem": "Android, Web",
+        "applicationCategory": "EducationApplication",
+        "url": "https://classtracks.app/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.classtracks.app",
+        "publisher": { "@id": "https://classtracks.app/#organization" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Does music help you study?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the task. Music, especially music with lyrics, slightly lowers performance when you read, memorise or write, because the words compete with the words you're trying to process. Music can help before you start, by lifting your mood and energy, and during simple or routine tasks. For hard thinking, silence or quiet instrumental music you know well is the safer choice." } },
+          { "@type": "Question", "name": "Is it bad to listen to music with lyrics while studying?", "acceptedAnswer": { "@type": "Answer", "text": "For reading, memorising and writing, yes. In one experiment, students scored lower on reading comprehension with lyrical music than in quiet, and it made no difference whether they liked the songs or not. A 2018 meta-analysis of 65 studies found that intelligible speech and music with lyrics were the most distracting sounds while reading. Lyrics are fine for routine tasks like formatting notes." } },
+          { "@type": "Question", "name": "Is lo-fi music good for studying?", "acceptedAnswer": { "@type": "Answer", "text": "We couldn't find a controlled study that tested lo-fi beats specifically. Lo-fi is usually instrumental, steady and not too fast, which matches the kind of music that distracted least in experiments. Keep it quiet and avoid tracks with vocal samples. If you study better in silence, that is still the stronger choice for reading and memorising." } },
+          { "@type": "Question", "name": "Does listening to classical music or Mozart make you smarter?", "acceptedAnswer": { "@type": "Answer", "text": "No. A meta-analysis of nearly 40 studies with over 3,000 participants found little support for a special Mozart effect. Any short boost after listening seems to come from better mood and energy, which upbeat music of any kind can give you. Classical music can still be a good instrumental choice while studying if you keep it quiet and calm." } },
+          { "@type": "Question", "name": "Does white noise or brown noise help you focus?", "acceptedAnswer": { "@type": "Answer", "text": "For some people. A 2024 review of 13 studies found that white or pink noise gave a small boost on tasks for children and young adults with ADHD or high attention problems, but slightly lowered performance for people without them. We found no controlled studies of brown noise. Steady noise is most useful for covering talking nearby, because speech distracts more than steady sound." } },
+          { "@type": "Question", "name": "What is the best music for studying maths?", "acceptedAnswer": { "@type": "Answer", "text": "For hard problems, silence is safest, because music generally hurt performance on complex tasks in experiments. If you get bored or restless in silence, try slow instrumental music you already know at a low volume. Save lively music for routine practice like repeating question types you can already solve." } },
+          { "@type": "Question", "name": "How loud should study music be?", "acceptedAnswer": { "@type": "Answer", "text": "Quiet enough that you could hear someone speaking to you at a normal voice. Fast, loud music hurt reading comprehension in experiments, and loud headphone use risks your hearing. The WHO-ITU safe listening standard says adults can listen at 80 dB for up to 40 hours a week, and safe time drops to about 4 hours a week at 90 dB." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PCJFGFXG"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="../../" class="brand" aria-label="ClassTrack home">
+        <span class="brand__logo">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <rect x="4" y="6" width="16" height="14" rx="2.6" fill="#fff"/><path d="M4 9a2.6 2.6 0 0 1 2.6-2.6h10.8A2.6 2.6 0 0 1 20 9v1.8H4Z" fill="#312C9D"/><rect x="8.3" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/><rect x="13.8" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/>
+            <path d="M8 13.4l2.7 2.7L16.4 10.2" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">ClassTrack</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="../../#features">Features</a>
+        <a href="../../#bunk">Bunk calculator</a>
+        <a href="../../#pricing">Pricing</a>
+        <a href="../../support/">Support</a>
+        <a href="https://app.classtracks.app/" class="nav__web">Sign in on the web</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="https://app.classtracks.app/" class="btn btn--ghost">Sign in</a>
+        <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener" class="btn btn--primary magnetic" data-magnetic>Get the app</a>
+      </div>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article">
+      <div class="container article__inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="../../">Home</a><span class="sep">/</span><a href="../">Guides</a><span class="sep">/</span><span>Music While Studying</span>
+        </nav>
+        <span class="pill"><span class="ms">headphones</span> Focus</span>
+        <h1>Does Music Help You Study? What the Research Says</h1>
+        <div class="article__meta">
+          <span><span class="ms">schedule</span> 11 min read</span>
+          <span><span class="ms">update</span> Updated December 2026</span>
+          <span><span class="ms">verified</span> By <a href="../author/prince-kumar/">Prince Kumar</a></span>
+        </div>
+
+        <div class="article__body">
+          <div class="tldr">
+            <h2>Quick answer</h2>
+            <p><strong>Music helps some kinds of studying and hurts others.</strong> While you read, memorise or write, music with lyrics lowers performance, even if it's your favourite song. A review of 65 studies found that speech and songs with words distract readers the most (Vasilev et al., 2018). Music does help in three places: <strong>before</strong> you start, because it lifts your mood and energy; during <strong>routine tasks</strong> like making notes neat; and in your <strong>breaks</strong>. For hard work, choose silence, or slow instrumental music you already know, played quietly. If people are talking near you, steady noise like rain or a fan covers speech better than a playlist. The <a href="#picker">free study sound picker</a> tells you what to play for your task.</p>
+          </div>
+
+          <p>Most students study with headphones in. Some say they can't focus without music, others can't focus with it, and both are partly right. Research on background music goes back more than 30 years, and the findings are more consistent than the arguments online suggest. What matters is the kind of task, whether the music has words, how fast and loud it is, and what kind of person you are. This guide explains each one in plain words and ends with a simple routine you can use tonight.</p>
+
+          <div class="guide-toc" aria-label="Table of contents">
+            <strong>On this page</strong>
+            <ol>
+              <li><a href="#short-version">The short version: what to play for each task</a></li>
+              <li><a href="#lyrics">Why lyrics hurt reading and memorising</a></li>
+              <li><a href="#mood">Where music helps: mood and energy</a></li>
+              <li><a href="#tempo">Tempo and volume matter more than genre</a></li>
+              <li><a href="#you">It also depends on you</a></li>
+              <li><a href="#picker">Free study sound picker</a></li>
+              <li><a href="#types">Lo-fi, classical, white noise, brown noise and binaural beats</a></li>
+              <li><a href="#noisy">Studying in a noisy home or hostel</a></li>
+              <li><a href="#routine">A study music routine that works</a></li>
+              <li><a href="#test">Test it on yourself</a></li>
+              <li><a href="#classtrack">Plan quiet focus time with ClassTrack</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ol>
+          </div>
+
+          <h2 id="short-version">The short version: what to play for each task</h2>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Task</th><th scope="col">What research suggests</th><th scope="col">Best choice</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Reading a textbook or notes</th><td>All background sound slightly lowers reading performance. Lyrics and speech lower it most.</td><td>Silence. If you need sound, quiet instrumental music you know.</td></tr>
+                <tr><th scope="row">Memorising facts, formulas or vocabulary</th><td>Songs with vocals disrupt short-term verbal memory more than instrumental music.</td><td>Silence.</td></tr>
+                <tr><th scope="row">Writing essays or answers</th><td>Writing uses the same language system that lyrics use.</td><td>Silence, or quiet instrumental music.</td></tr>
+                <tr><th scope="row">Hard maths or problem solving</th><td>Music generally hurt complex tasks in experiments.</td><td>Silence. Slow instrumental music if silence makes you restless.</td></tr>
+                <tr><th scope="row">Routine work: formatting, making flashcards neat, organising files</th><td>Music helped simple tasks and lifted mood.</td><td>Any music you like, lyrics included.</td></tr>
+                <tr><th scope="row">Brainstorming project ideas</th><td>A moderate hum of background noise helped creative tasks. Very loud noise hurt them.</td><td>Quiet café-style background sound.</td></tr>
+                <tr><th scope="row">Before a session or in a break</th><td>Upbeat music you enjoy raises energy and mood.</td><td>Your favourite songs.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="lyrics">Why lyrics hurt reading and memorising</h2>
+          <p>When you read or memorise, you hold words in a short-term "inner voice" while you make sense of them. Words in a song go into the same system, even when you try to ignore them. Psychologists call this the irrelevant speech effect. That's why lyrics cause more trouble than a fan or the sound of rain.</p>
+          <ul>
+            <li><strong>Vocals vs instruments.</strong> In a classic set of experiments, people tried to remember short lists while music played. Vocal music disrupted memory much more than instrumental music, and instrumental music wasn't clearly worse than silence (Salamé &amp; Baddeley, 1989).</li>
+            <li><strong>Your favourite songs aren't safe.</strong> In a reading comprehension experiment, students scored lower with lyrical music than in quiet or with instrumental music, and it made no difference whether the lyrical songs were ones they liked or disliked (Perham &amp; Currie, 2014). Liking a song doesn't stop its words from competing with the page.</li>
+            <li><strong>The big picture.</strong> A 2018 meta-analysis of 65 studies found that background noise, speech and music all have a small but reliable negative effect on reading. Intelligible speech and music with lyrics were the most distracting, and the effect was similar for children and adults (Vasilev, Kirkby &amp; Angele, 2018).</li>
+          </ul>
+          <p>An earlier meta-analysis came to a similar view: compared with no music, background music disturbed reading and had small negative effects on memory, but improved mood and sports performance (Kämpfe, Sedlmeier &amp; Renkewitz, 2011). So the effect on studying is usually small, but it points the same way in study after study. Over a semester of reading, small costs add up.</p>
+          <div class="callout callout--info">
+            <span class="ms" aria-hidden="true">info</span>
+            <p><strong>Songs in a language you don't speak?</strong> They may be less distracting than songs you understand, but they aren't free. In the same early experiments, unattended speech disrupted memory even when it was in a foreign language (Salamé &amp; Baddeley, 1989). Instrumental music is the safer choice.</p>
+          </div>
+
+          <h2 id="mood">Where music helps: mood and energy</h2>
+          <p>In the 1990s, the "Mozart effect" claimed that listening to Mozart made people smarter. It doesn't. A meta-analysis of nearly 40 studies with more than 3,000 participants found little support for any special effect of Mozart's music (Pietschnig, Voracek &amp; Formann, 2010).</p>
+          <p>The small boost some studies found has a simpler explanation. In one experiment, people did better on a spatial test after hearing an upbeat Mozart sonata than after silence, but not after a slow, sad piece. When the researchers accounted for how energised and happy people felt, the effect disappeared (Thompson, Schellenberg &amp; Husain, 2001). Music helped because it changed mood and energy, and any music you enjoy can do that.</p>
+          <p>That gives you a useful rule: <strong>use music to get into study mode, not to stay in it.</strong> If you feel flat after college or can't make yourself start, play one or two upbeat songs you like, then switch to quiet when you open the book. If getting started is the real problem, our guide on <a href="../how-to-stop-procrastinating/">how to stop procrastinating</a> has more fixes.</p>
+
+          <h2 id="tempo">Tempo and volume matter more than genre</h2>
+          <p>Even music without words can get in the way if it's fast and loud. In one experiment, people read passages while instrumental music played at different speeds and volumes. Only fast, loud music lowered reading comprehension below the no-music baseline (Thompson, Schellenberg &amp; Letnic, 2012).</p>
+          <p>So "instrumental" isn't automatically safe. A loud, busy track with sudden drops pulls your attention away from the page. If you play anything while you read, choose music that is:</p>
+          <ul>
+            <li><strong>Instrumental</strong>, with no vocals or vocal samples,</li>
+            <li><strong>Slow to medium</strong> in speed,</li>
+            <li><strong>Familiar</strong>, so it doesn't surprise you,</li>
+            <li><strong>Quiet</strong>, low enough to hear someone talking to you,</li>
+            <li><strong>Steady</strong>, without big changes in volume.</li>
+          </ul>
+
+          <h2 id="you">It also depends on you</h2>
+          <p>One student swears by music and another can't stand it, and the research partly explains why. In a 2019 study, music generally hurt performance on a complex task, but complex music helped on a simple task. People who get bored easily and need more stimulation were affected differently from people who don't (Gonzalez &amp; Aiello, 2019).</p>
+          <p>In practice: if silence makes you restless and you start checking your phone, quiet instrumental music may keep you at your desk longer, and that can be worth a small cost to reading. If you're happy in silence, you lose nothing by staying there. The <a href="#test">two-week test</a> below shows you which kind of student you are, using your own results instead of a feeling.</p>
+
+          <h2 id="picker">Free study sound picker: what should I listen to?</h2>
+          <div class="tool" id="soundPick">
+            <div class="tool__head">
+              <span class="tool__badge"><span class="ms">graphic_eq</span></span>
+              <div>
+                <h3>Find the best sound for your study session</h3>
+                <p>Everything runs in your browser. Nothing is sent or stored.</p>
+              </div>
+            </div>
+            <div class="tool__grid">
+              <div class="tool__field">
+                <label for="spTask">What are you doing?</label>
+                <select id="spTask">
+                  <option value="read" selected>Reading a textbook or notes</option>
+                  <option value="memo">Memorising facts, formulas or words</option>
+                  <option value="write">Writing an essay or answers</option>
+                  <option value="maths">Maths or problem solving</option>
+                  <option value="routine">Routine work (formatting, flashcards, organising)</option>
+                  <option value="creative">Brainstorming ideas</option>
+                </select>
+              </div>
+              <div class="tool__field">
+                <label for="spPlace">How noisy is your space?</label>
+                <select id="spPlace">
+                  <option value="quiet" selected>Quiet</option>
+                  <option value="chatter">People talking or a TV nearby</option>
+                  <option value="loud">Very loud (traffic, building work, loud roommates)</option>
+                </select>
+              </div>
+              <div class="tool__field">
+                <label for="spIssue">What usually gets in the way?</label>
+                <select id="spIssue">
+                  <option value="none" selected>Nothing in particular</option>
+                  <option value="bored">I get bored or can't start</option>
+                  <option value="distract">I get distracted easily</option>
+                  <option value="anxious">I feel stressed or anxious</option>
+                </select>
+              </div>
+              <div class="tool__field">
+                <label for="spAdhd">Do you have ADHD or strong attention problems?</label>
+                <select id="spAdhd">
+                  <option value="no" selected>No or not sure</option>
+                  <option value="yes">Yes</option>
+                </select>
+              </div>
+            </div>
+            <div class="tool__result" id="spResult" role="status" aria-live="polite">
+              <span class="big">-</span>
+              <span class="sub">Answer the questions above.</span>
+              <ul class="split-list" id="spList"></ul>
+            </div>
+          </div>
+          <script>
+          (function () {
+            var ids = ['spTask', 'spPlace', 'spIssue', 'spAdhd'];
+            var el = {}; ids.forEach(function (id) { el[id] = document.getElementById(id); });
+            var out = document.getElementById('spResult'), big = out.querySelector('.big'), sub = out.querySelector('.sub'), list = document.getElementById('spList');
+            function li(label, value) {
+              var e = document.createElement('li'), a = document.createElement('span'), b = document.createElement('b');
+              a.textContent = label; b.textContent = value; e.appendChild(a); e.appendChild(b); list.appendChild(e);
+            }
+            function update() {
+              list.innerHTML = '';
+              var task = el.spTask.value, place = el.spPlace.value, issue = el.spIssue.value, adhd = el.spAdhd.value === 'yes';
+              var verbal = task === 'read' || task === 'memo' || task === 'write';
+              var hard = verbal || task === 'maths';
+              var state = 'good', head, why, during, avoid;
+              if (hard) {
+                if (place === 'loud') {
+                  state = 'bad';
+                  head = 'Best choice: move somewhere quieter';
+                  why = 'Loud noise works against this task. A library, an empty classroom or a quieter time of day will help more than any playlist.';
+                  during = 'If you can\u2019t move, use earplugs or noise-cancelling headphones, and add quiet steady noise such as rain or a fan.';
+                } else if (place === 'chatter') {
+                  state = '';
+                  head = 'Best choice: block the talking';
+                  why = 'Speech you can understand is the most distracting sound while you read or think. Steady sound covers it better than songs do.';
+                  during = 'Earplugs or noise-cancelling headphones first. If you still hear voices, play steady rain, fan or white noise quietly' + (verbal ? '.' : ', or slow instrumental music you know well.');
+                } else if (issue === 'bored' && !verbal) {
+                  head = 'Best choice: silence, or slow instrumental music';
+                  why = 'Music usually hurts hard problem solving a little, but if silence makes you restless, quiet music you already know may keep you at your desk longer.';
+                  during = 'Try silence first. If you drift, play slow, familiar instrumental music at a low volume.';
+                } else {
+                  head = 'Best choice: silence';
+                  why = verbal ? 'Reading, memorising and writing use the same inner voice that lyrics use, so quiet gives you the best results.' : 'Music generally lowered performance on complex tasks in experiments, so quiet is the safer choice.';
+                  during = verbal ? 'Silence. If you really want sound, slow instrumental music you know, played quietly.' : 'Silence. Slow instrumental music only if silence makes you restless.';
+                }
+                avoid = verbal ? 'Songs with lyrics (even favourites), podcasts, TV and videos in the background.' : 'Songs with lyrics and fast, loud tracks.';
+              } else if (task === 'routine') {
+                head = 'Best choice: music you like';
+                why = 'Simple, repetitive tasks don\u2019t need your inner voice, and music makes them more enjoyable. In one study, music even helped simple-task performance.';
+                during = 'Any music you enjoy, lyrics included.';
+                avoid = 'Videos, or podcasts you\u2019ll want to follow closely.';
+                if (place !== 'quiet') why += ' It also covers background noise.';
+              } else {
+                state = place === 'loud' ? 'bad' : 'good';
+                head = place === 'loud' ? 'Best choice: somewhere a little quieter' : 'Best choice: quiet caf\u00e9-style sound';
+                why = place === 'loud' ? 'A moderate hum helped creative tasks in experiments, but very loud noise hurt them.' : 'A moderate background hum helped people on creative tasks more than near silence did.';
+                during = 'A low caf\u00e9 or rain soundscape, or a real caf\u00e9 or common room.';
+                avoid = 'Very loud noise and conversations you\u2019ll want to listen to.';
+              }
+              out.setAttribute('data-state', state);
+              big.textContent = head;
+              sub.textContent = why;
+              li('While you work', during);
+              li('Before you start', issue === 'bored' ? 'Play 1 or 2 upbeat songs you like to lift your energy, then switch.' : issue === 'anxious' ? 'Play a calm song you like for a few minutes, take a few slow breaths, then start.' : 'Nothing needed. Just start.');
+              if (issue === 'distract') li('Also try', 'Put your phone in another room and use a focus timer. Music apps are a common way into your phone.');
+              if (hard && adhd) li('Worth testing', 'Quiet white or pink noise. In a 2024 review it gave a small boost to young people with ADHD.');
+              else if (hard && place === 'chatter') li('Note', 'For people without ADHD, white noise slightly lowered performance in a 2024 review, so use it to cover talking, not by default.');
+              li('In your breaks', 'Anything you like. This is where music helps most.');
+              li('Volume', 'Low enough to hear someone speak to you at a normal voice.');
+              li('Avoid', avoid);
+            }
+            ids.forEach(function (id) { el[id].addEventListener('input', update); el[id].addEventListener('change', update); });
+            update();
+          })();
+          </script>
+          <p><strong>How it works:</strong> the picker sorts tasks into two groups. Reading, memorising, writing and hard problem solving need focused thinking, so it suggests silence, and steady noise only to cover talking. Routine and creative tasks get music or background sound, based on the studies in this guide. Your answers about noise, boredom, stress and ADHD change the advice for before, during and after the session. It's a starting point, not a test. The <a href="#test">two-week test</a> tells you what works for you.</p>
+
+          <h2 id="types">Lo-fi, classical, white noise, brown noise and binaural beats</h2>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Sound</th><th scope="col">What the evidence says</th><th scope="col">Our verdict</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Lo-fi beats</th><td>We couldn't find a controlled study of lo-fi itself. It's usually instrumental, steady and not too fast, which matches the music that distracted least in experiments.</td><td>A reasonable choice if you want sound. Skip tracks with vocal samples.</td></tr>
+                <tr><th scope="row">Classical music</th><td>No special "Mozart effect" (Pietschnig et al., 2010). Calm pieces are instrumental and steady.</td><td>Good if it's calm and quiet. Loud, dramatic pieces can distract.</td></tr>
+                <tr><th scope="row">Film and game soundtracks</th><td>Not studied as a group, but many are built to sit in the background without words.</td><td>Fine for most tasks if you pick calm tracks.</td></tr>
+                <tr><th scope="row">White and pink noise</th><td>A 2024 review of 13 studies found a small benefit for children and young adults with ADHD or high attention problems, and a slight cost for people without them (Nigg et al., 2024).</td><td>Worth testing if you have ADHD. Otherwise, use it to cover talking.</td></tr>
+                <tr><th scope="row">Brown noise</th><td>Popular online, but the 2024 review only found studies of white and pink noise.</td><td>Little direct evidence. Treat it like white noise.</td></tr>
+                <tr><th scope="row">Rain, fan or café sounds</th><td>Steady sound distracts less than speech. A moderate café-level hum helped creative tasks (Mehta, Zhu &amp; Cheema, 2012).</td><td>Good for masking noise and for brainstorming.</td></tr>
+                <tr><th scope="row">Binaural beats</th><td>A 2023 review of 14 studies found inconsistent evidence that they even change brainwaves as claimed: 5 studies supported it, 8 didn't and 1 was mixed (Ingendoh et al., 2023).</td><td>Not proven. Fine if you like the sound, but don't expect a brain boost.</td></tr>
+                <tr><th scope="row">Podcasts, TV, YouTube videos</th><td>Intelligible speech is the most distracting sound while reading (Vasilev et al., 2018).</td><td>Save them for breaks.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="noisy">Studying in a noisy home or hostel</h2>
+          <p>Many students don't choose music because they love it. They choose it because home is loud, a roommate is on a call, or the hostel corridor never goes quiet. In that case, the question isn't "music or silence" but "music or chatter", and the order of choices changes:</p>
+          <ol>
+            <li><strong>Move if you can.</strong> A library, reading room, empty classroom or a quieter time of day beats anything you can play.</li>
+            <li><strong>Block sound first.</strong> Foam earplugs are cheap and work well for reading. Noise-cancelling headphones help most with low, steady sounds like fans and traffic.</li>
+            <li><strong>Cover what's left with steady sound.</strong> Rain, a fan or white noise at low volume hides voices better than music does, and doesn't add words of its own.</li>
+            <li><strong>Use music with words only for routine tasks.</strong> When you switch to formatting notes or making flashcards neat, play what you like.</li>
+          </ol>
+          <p>Also talk to the people you live with. "I've got a test on Friday, can we keep the TV low from 7 to 9?" works more often than you'd expect. Shared study hours also help: our guide to <a href="../body-doubling-study-with-me/">body doubling and study-with-me sessions</a> explains why working next to someone helps you focus.</p>
+
+          <h2 id="routine">A study music routine that works</h2>
+          <ul class="checklist" id="musicRoutine">
+            <li><input type="checkbox" id="mr1" /><label for="mr1">Before: 1 or 2 upbeat songs to get going, if you need them</label></li>
+            <li><input type="checkbox" id="mr2" /><label for="mr2">Phone on Do Not Disturb, music queued so you don't open the app mid-session</label></li>
+            <li><input type="checkbox" id="mr3" /><label for="mr3">During reading, memorising or writing: silence or quiet instrumental music</label></li>
+            <li><input type="checkbox" id="mr4" /><label for="mr4">During routine tasks: any music you like</label></li>
+            <li><input type="checkbox" id="mr5" /><label for="mr5">Volume low enough to hear someone talk to you</label></li>
+            <li><input type="checkbox" id="mr6" /><label for="mr6">Breaks: your favourite songs, as a reward</label></li>
+          </ul>
+          <p>Playlists are a common route into your phone. You open the app to skip one song, see a notification, and 15 minutes are gone. Pick one long playlist or a single soundscape before you start, and don't touch it until your break. Our guide to <a href="../brain-rot-how-to-fix-your-focus/">fixing your focus</a> has more on keeping your phone out of study sessions.</p>
+          <div class="callout callout--warn">
+            <span class="ms" aria-hidden="true">warning</span>
+            <p><strong>Protect your hearing.</strong> Long study sessions mean many hours with headphones on. The WHO-ITU safe listening standard says adults can safely listen at 80 dB for up to 40 hours a week, and only about 4 hours a week at 90 dB (World Health Organization &amp; ITU, 2019). Many phones can warn you about loud headphone use in their sound or health settings. If you have to raise the volume to cover noise, use earplugs or noise cancelling instead.</p>
+          </div>
+
+          <h2 id="test">Test it on yourself: the two-week experiment</h2>
+          <p>Studies report averages, and you aren't an average. You can find out whether music helps you with a simple test, using results instead of how focused you feel:</p>
+          <ol>
+            <li><strong>Pick one kind of task</strong>, such as reading one textbook section of about the same length each day.</li>
+            <li><strong>Swap conditions each day</strong>: silence one day, your usual music the next, for two weeks.</li>
+            <li><strong>Measure what you remember.</strong> After each session, close the book and write down everything you can recall for 5 minutes, then count the correct points. This is the <a href="../blurting-method/">blurting method</a>, and it doubles as revision.</li>
+            <li><strong>Note how long you stayed at your desk</strong> before your first unplanned break.</li>
+            <li><strong>Compare the averages.</strong> If your recall is similar with music and you stay at your desk longer, keep the music for that task. If recall drops, save music for breaks.</li>
+          </ol>
+          <p>Feeling focused and being focused aren't the same. Music often makes studying feel easier and more pleasant, which is a real benefit, but check it against what you actually remember.</p>
+
+          <h2 id="example">Worked example: Riya's evening</h2>
+          <p>Riya lives with her family and studies from 7 to 10 pm. Her brother watches TV in the next room, and she usually plays a pop playlist to drown it out. After using the picker, she changes three things:</p>
+          <ul class="split-list">
+            <li><span>7:00 pm, before starting</span><b>2 upbeat songs</b></li>
+            <li><span>7:05 to 8:30 pm, reading biology</span><b>earplugs + quiet rain sound</b></li>
+            <li><span>Breaks between focus sessions</span><b>her pop playlist</b></li>
+            <li><span>8:45 to 9:30 pm, maths practice</span><b>quiet instrumental she knows</b></li>
+            <li><span>9:30 to 10:00 pm, making flashcards neat</span><b>pop playlist, lyrics fine</b></li>
+          </ul>
+          <p>After two weeks of the test above, her end-of-session recall for biology goes up, and she stops losing time skipping songs. She keeps the music, but moves it to the parts of the evening where it doesn't compete with her reading.</p>
+
+          <h2 id="classtrack">Plan quiet focus time with ClassTrack</h2>
+          <p>The easiest way to study in quiet is to plan your hardest work for the times when quiet is possible. ClassTrack is a free student app on <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">Android</a> and the <a href="https://app.classtracks.app/">web</a> with a timetable, study planner, Pomodoro focus timer and habits in one place.</p>
+          <ul>
+            <li><strong>Put reading in your quiet hours.</strong> Add your classes to the timetable to see your free blocks, then use the Planner to put reading and memorising in the times your home, hostel or library is quietest.</li>
+            <li><strong>Use the focus timer as your music switch.</strong> Quiet while the timer runs, music when the break starts. The timer ending is your reward.</li>
+            <li><strong>Save routine tasks for noisy times.</strong> Add tasks like "make flashcards for chapter 4" for the evenings when the house is loud and music is fine.</li>
+            <li><strong>Track the habit.</strong> Add a habit such as "First focus session in silence" and keep the streak going while you run the two-week test.</li>
+          </ul>
+
+          <h2 id="mistakes">Mistakes students make with study music</h2>
+          <ul>
+            <li><strong>Using the same playlist for everything.</strong> Music that's great for formatting notes can hurt reading. Match the sound to the task.</li>
+            <li><strong>Trusting how it feels.</strong> Music makes studying more pleasant, which can feel like better focus. Check your recall instead.</li>
+            <li><strong>Turning the volume up to beat the noise.</strong> Louder music distracts more and risks your hearing. Block sound first.</li>
+            <li><strong>Background YouTube or a series "just for company".</strong> Speech is the most distracting sound there is while reading.</li>
+            <li><strong>Picking new songs mid-session.</strong> Every skip is a trip into your phone. Queue it once.</li>
+            <li><strong>Practising in music, sitting the exam in silence.</strong> Exam halls are quiet. Do some of your past-paper practice in silence so the hall feels normal.</li>
+          </ul>
+
+          <h2 id="how-we-checked">How we checked this guide</h2>
+          <p>Research figures come from the published papers, abstracts and official documents in the sources section, and we kept each claim to what those studies found. Most of these studies were short lab experiments with university students, and the effects of music on studying were usually small, so treat them as a guide to the likely direction, not a precise measure of how many marks music costs. We searched for controlled studies of lo-fi music and brown noise and didn't find any, so our advice on those is based on studies of similar sounds. The study sound picker uses simple rules we wrote from these findings. It isn't medical advice, and it doesn't diagnose ADHD. We described ClassTrack's features as they worked on Android and at app.classtracks.app in December 2026. <strong>Disclosure:</strong> ClassTrack publishes this guide and makes the app it mentions. Read our <a href="../../editorial-policy/">editorial policy</a> to see how we research and update guides.</p>
+
+          <div class="keytakeaways">
+            <h2>Key takeaways</h2>
+            <ul>
+              <li>Music with lyrics lowers reading, memorising and writing performance, even when you like the songs.</li>
+              <li>Music helps before you start, during routine tasks and in breaks, mostly by lifting your mood and energy.</li>
+              <li>If you want sound for hard work, choose slow, familiar, instrumental music played quietly.</li>
+              <li>In a noisy place, block sound first and cover talking with steady noise rather than songs.</li>
+              <li>Run a two-week test and judge by what you remember, not by how focused you feel.</li>
+            </ul>
+          </div>
+
+          <div class="article-cta reveal">
+            <h2>Plan your quiet hours, then reward them</h2>
+            <p><strong>ClassTrack</strong> puts your timetable, study plan and a Pomodoro focus timer in one place, so you can put reading in your quietest hours and save the music for breaks. Free on Android and the web.</p>
+            <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener" class="btn btn--primary btn--lg magnetic" data-magnetic>Get ClassTrack free</a>
+            <p class="article-cta__alt">On a laptop? <a href="https://app.classtracks.app/">Open the web app</a></p>
+          </div>
+
+          <section id="faq">
+            <h2>Frequently asked questions</h2>
+            <div class="faq">
+              <details class="faq__item reveal" open>
+                <summary>Does music help you study?<span class="faq__ic"></span></summary>
+                <div class="faq__a">It depends on the task. Music, especially music with lyrics, slightly lowers performance when you read, memorise or write, because the words compete with the words you're trying to process. Music can help before you start, by lifting your mood and energy, and during simple or routine tasks. For hard thinking, silence or quiet instrumental music you know well is the safer choice.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Is it bad to listen to music with lyrics while studying?<span class="faq__ic"></span></summary>
+                <div class="faq__a">For reading, memorising and writing, yes. In one experiment, students scored lower on reading comprehension with lyrical music than in quiet, and it made no difference whether they liked the songs or not. A 2018 meta-analysis of 65 studies found that intelligible speech and music with lyrics were the most distracting sounds while reading. Lyrics are fine for routine tasks like formatting notes.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Is lo-fi music good for studying?<span class="faq__ic"></span></summary>
+                <div class="faq__a">We couldn't find a controlled study that tested lo-fi beats specifically. Lo-fi is usually instrumental, steady and not too fast, which matches the kind of music that distracted least in experiments. Keep it quiet and avoid tracks with vocal samples. If you study better in silence, that is still the stronger choice for reading and memorising.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Does listening to classical music or Mozart make you smarter?<span class="faq__ic"></span></summary>
+                <div class="faq__a">No. A meta-analysis of nearly 40 studies with over 3,000 participants found little support for a special Mozart effect. Any short boost after listening seems to come from better mood and energy, which upbeat music of any kind can give you. Classical music can still be a good instrumental choice while studying if you keep it quiet and calm.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>Does white noise or brown noise help you focus?<span class="faq__ic"></span></summary>
+                <div class="faq__a">For some people. A 2024 review of 13 studies found that white or pink noise gave a small boost on tasks for children and young adults with ADHD or high attention problems, but slightly lowered performance for people without them. We found no controlled studies of brown noise. Steady noise is most useful for covering talking nearby, because speech distracts more than steady sound.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>What is the best music for studying maths?<span class="faq__ic"></span></summary>
+                <div class="faq__a">For hard problems, silence is safest, because music generally hurt performance on complex tasks in experiments. If you get bored or restless in silence, try slow instrumental music you already know at a low volume. Save lively music for routine practice like repeating question types you can already solve.</div>
+              </details>
+              <details class="faq__item reveal">
+                <summary>How loud should study music be?<span class="faq__ic"></span></summary>
+                <div class="faq__a">Quiet enough that you could hear someone speaking to you at a normal voice. Fast, loud music hurt reading comprehension in experiments, and loud headphone use risks your hearing. The WHO-ITU safe listening standard says adults can listen at 80 dB for up to 40 hours a week, and safe time drops to about 4 hours a week at 90 dB.</div>
+              </details>
+            </div>
+          </section>
+
+          <h2 id="sources">Sources</h2>
+          <ul>
+            <li>Vasilev, M. R., Kirkby, J. A., &amp; Angele, B. (2018). Auditory distraction during reading: A Bayesian meta-analysis of a continuing controversy. <em>Perspectives on Psychological Science, 13</em>(5), 567–597. <a href="https://pubmed.ncbi.nlm.nih.gov/29958067/" target="_blank" rel="noopener">PubMed</a>.</li>
+            <li>Perham, N., &amp; Currie, H. (2014). Does listening to preferred music improve reading comprehension performance? <em>Applied Cognitive Psychology, 28</em>(2), 279–284.</li>
+            <li>Salamé, P., &amp; Baddeley, A. (1989). Effects of background music on phonological short-term memory. <em>Quarterly Journal of Experimental Psychology, 41A</em>(1), 107–122. <a href="https://journals.sagepub.com/doi/10.1080/14640748908402355" target="_blank" rel="noopener">SAGE</a>.</li>
+            <li>Kämpfe, J., Sedlmeier, P., &amp; Renkewitz, F. (2011). The impact of background music on adult listeners: A meta-analysis. <em>Psychology of Music, 39</em>(4), 424–448. <a href="https://eric.ed.gov/?id=EJ944201" target="_blank" rel="noopener">ERIC</a>.</li>
+            <li>Thompson, W. F., Schellenberg, E. G., &amp; Letnic, A. K. (2012). Fast and loud background music disrupts reading comprehension. <em>Psychology of Music, 40</em>(6), 700–708. <a href="https://journals.sagepub.com/doi/10.1177/0305735611400173" target="_blank" rel="noopener">SAGE</a>.</li>
+            <li>Thompson, W. F., Schellenberg, E. G., &amp; Husain, G. (2001). Arousal, mood, and the Mozart effect. <em>Psychological Science, 12</em>(3), 248–251.</li>
+            <li>Pietschnig, J., Voracek, M., &amp; Formann, A. K. (2010). Mozart effect–Shmozart effect: A meta-analysis. <em>Intelligence, 38</em>(3), 314–323.</li>
+            <li>Gonzalez, M. F., &amp; Aiello, J. R. (2019). More than meets the ear: Investigating how music affects cognitive task performance. <em>Journal of Experimental Psychology: Applied, 25</em>(3), 431–444. <a href="https://pubmed.ncbi.nlm.nih.gov/30688499/" target="_blank" rel="noopener">PubMed</a>.</li>
+            <li>Mehta, R., Zhu, R., &amp; Cheema, A. (2012). Is noise always bad? Exploring the effects of ambient noise on creative cognition. <em>Journal of Consumer Research, 39</em>(4), 784–799.</li>
+            <li>Nigg, J. T., et al. (2024). Systematic review and meta-analysis: Do white noise or pink noise help with task performance in youth with attention-deficit/hyperactivity disorder or with elevated attention problems? <em>Journal of the American Academy of Child &amp; Adolescent Psychiatry, 63</em>(8), 778–788. <a href="https://www.eurekalert.org/news-releases/1054233" target="_blank" rel="noopener">OHSU news release</a>.</li>
+            <li>Ingendoh, R. M., Posny, E. S., &amp; Heine, A. (2023). Binaural beats to entrain the brain? A systematic review of the effects of binaural beat stimulation on brain oscillatory activity, and the implications for psychological research and intervention. <em>PLoS ONE, 18</em>(5), e0286023. <a href="https://pubmed.ncbi.nlm.nih.gov/37205669/" target="_blank" rel="noopener">PubMed</a>.</li>
+            <li>World Health Organization &amp; International Telecommunication Union (2019). <em>Safe listening devices and systems: A WHO-ITU standard.</em> <a href="https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening" target="_blank" rel="noopener">WHO</a>.</li>
+          </ul>
+
+          <div class="author-box">
+            <img class="author-box__avatar" src="../author-prince.svg" width="58" height="58" loading="lazy" alt="Illustration of Prince Kumar" />
+            <div class="author-box__body">
+              <div class="author-box__name"><a href="../author/prince-kumar/">Prince Kumar</a></div>
+              <div class="author-box__role">Writer · MBA student &amp; data analyst</div>
+              <p class="author-box__bio">Prince Kumar is an MBA student at Dr. B.R. Ambedkar University Delhi and a Google-certified data analyst. He writes ClassTrack's guides for students around the world and checks every fact against primary sources. <strong>Disclosure:</strong> ClassTrack makes a student planner app. <a href="../../editorial-policy/">Editorial policy</a>.</p>
+              <div class="author-box__links">
+                <a href="https://www.linkedin.com/in/princekumarr007/" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> LinkedIn</a>
+                <a href="https://x.com/Princek26161487" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> X (Twitter)</a>
+                <a href="https://princekumar.me/" target="_blank" rel="noopener nofollow me"><span class="ms">link</span> Website</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="related">
+            <h2>Related guides</h2>
+            <div class="related__grid">
+              <a href="../brain-rot-how-to-fix-your-focus/"><span class="ms">psychology</span> Brain Rot: How to Fix Your Focus</a>
+              <a href="../pomodoro-technique/"><span class="ms">timer</span> The Pomodoro Technique</a>
+              <a href="../how-to-read-a-textbook/"><span class="ms">menu_book</span> How to Read a Textbook Faster</a>
+              <a href="../how-to-stop-feeling-sleepy-while-studying/"><span class="ms">bedtime</span> Stop Feeling Sleepy While Studying</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="../../" class="brand">
+          <span class="brand__logo">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+              <rect x="4" y="6" width="16" height="14" rx="2.6" fill="#fff"/><path d="M4 9a2.6 2.6 0 0 1 2.6-2.6h10.8A2.6 2.6 0 0 1 20 9v1.8H4Z" fill="#312C9D"/><rect x="8.3" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/><rect x="13.8" y="3.4" width="1.9" height="4.8" rx="0.95" fill="#F5A623"/>
+              <path d="M8 13.4l2.7 2.7L16.4 10.2" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand__name">ClassTrack</span>
+        </a>
+        <p>Your entire student life, on track.</p>
+      </div>
+      <nav class="footer__col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="../../#features">Features</a>
+        <a href="../../#bunk">Bunk calculator</a>
+        <a href="../../discounts/">Student discounts</a>
+        <a href="../../#pricing">Pricing</a>
+      </nav>
+      <nav class="footer__col" aria-label="Guides">
+        <h3>Guides</h3>
+        <a href="../exam-countdown-calculator/">Exam countdown</a>
+        <a href="../study-plan-for-exams/">Study plan for exams</a>
+        <a href="../finals-week-survival-guide/">Finals week guide</a>
+        <a href="../">All guides</a>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h3>Company</h3>
+        <a href="../../#hero">About</a>
+        <a href="../../editorial-policy/">Editorial policy</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../terms/">Terms</a>
+        <a href="../../support/">Support</a>
+        <a href="../../partners/">Partner with us</a>
+      </nav>
+      <nav class="footer__col" aria-label="Get the app">
+        <h3>Get the app</h3>
+        <a href="../../#get" data-ios-waitlist>App Store (coming soon)</a>
+        <a href="https://play.google.com/store/apps/details?id=com.classtracks.app" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://app.classtracks.app/">Web app</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> ClassTrack. Made for students.</span>
+      <span class="footer__made">Crafted with <span class="ms ms--fill">favorite</span> for students</span>
+    </div>
+  </footer>
+
+  <script src="../../script.js" defer></script>
+  <script src="../tools.js" defer></script>
+</body>
+</html>
